@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KoopCraft: Active Cable Learning Arena | Delby AI</title>
+    <meta name="description" content="Interactive Koopman Operator Active Learning for Cable Dynamics - Real-time observable function design and physics-validated manipulation" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        /* Colors */
+        --color-primary: #00ff88;
+        --color-secondary: #4488ff;
+        --color-accent: #ff6600;
+        --color-error: #ff3333;
+
+        /* Backgrounds */
+        --bg-primary: #0a0a0a;
+        --bg-secondary: #1a1a1a;
+        --bg-elevated: #222222;
+
+        /* Text */
+        --text-primary: #ffffff;
+        --text-secondary: #e0e0e0;
+        --text-tertiary: #888888;
+        --text-muted: #666666;
+
+        /* Borders */
+        --border-primary: #333333;
+        --border-secondary: #1a1a1a;
+
+        /* Spacing scale (8px base) */
+        --space-xs: 4px;
+        --space-sm: 8px;
+        --space-md: 16px;
+        --space-lg: 24px;
+        --space-xl: 32px;
+        --space-2xl: 48px;
+
+        /* Border radius */
+        --radius-sm: 4px;
+        --radius-md: 6px;
+        --radius-lg: 8px;
+        --radius-xl: 12px;
+
+        /* Typography */
+        --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        --font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: var(--font-sans);
+        background: var(--bg-primary);
+        color: var(--text-secondary);
+        overflow-x: hidden;
+      }
+      #root {
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+      }
+
+      /* Custom slider styling */
+      input[type="range"] {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 100%;
+        height: 4px;
+        background: var(--border-primary);
+        outline: none;
+        border-radius: var(--radius-sm);
+      }
+
+      input[type="range"]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 16px;
+        height: 16px;
+        background: var(--color-primary);
+        cursor: pointer;
+        border-radius: 50%;
+        transition: all 0.15s ease;
+      }
+
+      input[type="range"]::-webkit-slider-thumb:hover {
+        background: var(--color-primary);
+        transform: scale(1.2);
+      }
+
+      input[type="range"]::-moz-range-thumb {
+        width: 16px;
+        height: 16px;
+        background: var(--color-primary);
+        cursor: pointer;
+        border-radius: 50%;
+        border: none;
+        transition: all 0.15s ease;
+      }
+
+      input[type="range"]::-moz-range-thumb:hover {
+        background: var(--color-primary);
+        transform: scale(1.2);
+      }
+    </style>
+    <script type="module" crossorigin src="/demo-koopcraft-active-cable-learner-interacti/assets/index-Dcon4E-F.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
